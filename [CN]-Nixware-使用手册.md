@@ -1,4 +1,5 @@
-这是Nixware[beta]的中文使用手册，请根据下方目录自行选择内容查看。
+这是Nixware[beta]的中文使用手册，请根据下方目录自行选择内容查看。  
+当前适用版本：**v2021.8.1**
 
 # 目录
 * [本体使用](#1)
@@ -111,8 +112,8 @@
 * **Fake angles**
 
   Enable：开启假身，开启后能够利用漏洞使得敌人只能看到你的假身模型，防止真身被击中  
-  Pitch：假身垂直角度，也即X轴，一共有三个选项：**Down（向下）**、**Zero（水平）**、**Up（向上）**  
-  Base yaw：假身水平角度，也即Y轴，一共有三个选项：**Backwards（背对）**、**Left（朝左）**、**Right（朝右）**，能够进行藏头（将头的位置设置在墙体的后面来防止爆头）  
+  Pitch：假身垂直角度，也即绕X轴，一共有三个选项：**Down（向下）**、**Zero（水平）**、**Up（向上）**  
+  Base yaw：假身水平角度，也即绕Y轴，一共有三个选项：**Backwards（背对）**、**Left（朝左）**、**Right（朝右）**，能够进行藏头（将头的位置设置在墙体的后面来防止爆头）  
   At targets：对准目标，开启后假身会对准敌人所在的方向，防止视野外敌人轻松攻击头部  
   Desync length：假身距离，影响假身分离距离，不同距离效果不同  
   Switch desync side：切换假身方向，可绑定按键，默认切换开启  
@@ -120,7 +121,7 @@
 * **Extra**
 
   Jittermove：抖动移动，开启后在移动时身体会抖动，防止被爆头  
-  Fakeduck：假蹲，可绑定键位，默认按住开启。开启后会开启fakelag并快速蹲下站起，使得自己以蹲下的姿态实现站立的射击范围，多用于高低差防止爆头  
+  Fakeduck：假蹲，可绑定键位，默认按住开启。开启后会开启fakelag并快速蹲下站起，使得自己以蹲下的姿态实现站立的射击范围，多用于高低差防止爆头。**注意开启假蹲后无法使用DT/HS**    
   Autopeek：自动peek，可绑定键位，默认按住开启。开启后开枪会快速回到初始的位置，多用于SSG 08和AWP，并配合DT使用  
   Slowwalk：慢走，俗称假走，开启后能够缓慢行走，配合假身jitter更好地防止被爆头  
   Slowwalk speed：慢走速度，范围为 **0%~100%**，调节慢走时的速度  
@@ -265,3 +266,98 @@
 
 <h1 id="2">拓展（Lua）使用</h1>
 
+<h3 id="2.1">lua for rage</h3>
+
+* [AA v1.2.lua](https://github.com/EPCN-fla/Nixware-Instruction/blob/main/lua/rage/AA%20v1.2.lua)  
+  论坛地址：https://nixware.cc/threads/14517/  
+  脚本状态：最后更新于2021.4.5，公开源码  
+  简要介绍：一个比较简易的AA lua，提供了fakelag，lowdelta功能，相较本体功能稍多一些，但由于其他AA lua的存在，使用这个不一定是最明智的选择。
+
+* [AntiAim Script.lua](https://github.com/EPCN-fla/Nixware-Instruction/blob/main/lua/rage/AntiAim%20Script.lua)  
+  论坛地址：https://nixware.cc/threads/15307/  
+  脚本状态：最后更新于2021.2.27，非公开源码  
+  简要介绍：一个比较强大的AA lua，提供多种desync类型，以及假身指示器。但是作者被ban了，源码也未公布，无法更新，部分地图会导致游戏崩溃，目前在等待修复前不建议使用。
+  
+* [Antihit.lua](https://github.com/EPCN-fla/Nixware-Instruction/blob/main/lua/rage/Antihit.lua)  
+  论坛地址：https://nixware.cc/threads/16435/  
+  脚本状态：最后更新于2021.7.8，公开源码  
+  简要介绍：另一个比较强大的AA lua，同样提供多种desync类型，以及假身指示器，并且更新快，公开源码方便修改或者增加功能。本仓库的Antihit.lua增加了Zero pitch onpeek功能，只要将按键绑定成autopeek相同的按键，当peek时会直立身体，实现更快的开枪和防止peek时被击中背部，**强烈推荐**。
+
+* [DT Helper.lua](https://github.com/EPCN-fla/Nixware-Instruction/blob/main/lua/rage/DT%20Helper.lua)  
+  论坛地址：https://nixware.cc/threads/15098/  
+  脚本状态：最后更新于2021.2.21，公开源码  
+  简要介绍：一个DT功能拓展的lua，能够修改在DT/HS/FD状态下枪械的命中率，命中部位，安全点，边缘数值，不错的拓展lua。
+
+* [DelCordPub3.0fix.lua](https://github.com/EPCN-fla/Nixware-Instruction/blob/main/lua/rage/DelCordPub3.0fix.lua)
+  论坛地址：https://nixware.cc/threads/13986/  
+  脚本状态：作者最近准备更新，日期未知，非公开源码  
+  简要介绍：基本上说得上是nixware[beta]功能最多的**免费lua**了。最大的缺点是加载时很慢，除此之外几乎无缺点，很多方面都有拓展，相当于几个lua整合在一起。当然主要的功能还是AA，但是很可惜这个lua的AA方面缺少一点功能，并且没有公开源码无法进行增加/修改，只能等待更新，不影响**强烈推荐**。
+
+* [Leg washer.lua](https://github.com/EPCN-fla/Nixware-Instruction/blob/main/lua/rage/Leg%20washer.lua)  
+  论坛地址：无  
+  脚本状态：最后更新于2021.7.30，公开源码  
+  简要介绍：自己无聊写的lua，从[Semi-Rage Helper.lua](https://github.com/EPCN-fla/Nixware-Instruction/blob/main/lua/rage/Semi-Rage%20Helper.lua)中复制的Baim代码进行修改，附带指示器，国内hvh干拉服洗脚专用。
+
+* [LegitAA V1.5.lua](https://github.com/EPCN-fla/Nixware-Instruction/blob/main/lua/rage/LegitAA%20V1.5.lua)  
+  论坛地址：https://nixware.cc/threads/14866/  
+  脚本状态：最后更新于2021.7.11，非公开源码  
+  简要介绍：目前论坛上唯一还在更新的合法aa，更新勤快，功能较全，附带指示器，红演的不二之选，**强烈推荐**。
+
+* [NFr.lua](https://github.com/EPCN-fla/Nixware-Instruction/blob/main/lua/rage/NFr.lua)  
+  论坛地址：https://nixware.cc/threads/14487/  
+  脚本状态：最后更新于2021.2.3，非公开源码  
+  简要介绍：非常强大的helper，有多种功能和指示器，但是作者和AntiAim Script.lua作者是同一位，被ban了，源码也未公布，无法更新或者修改。截止手册更新日期还能够使用。
+
+* [RageEssentials.lua](https://github.com/EPCN-fla/Nixware-Instruction/blob/main/lua/rage/RageEssentials.lua)  
+  论坛地址：https://nixware.cc/threads/14487/  
+  脚本状态：最后更新于2021.7.19，公开源码  
+  简要介绍：也是一个非常强大的helper，有望替代NFr.lua，目前缺少指示器以及NFr.lua的部分功能，但是作者公开源码，自行加上不是什么难题，本人有空修改后会上传至本仓库，**强烈推荐**。
+
+* [Semi-Rage Helper.lua](https://github.com/EPCN-fla/Nixware-Instruction/blob/main/lua/rage/Semi-Rage%20Helper.lua)  
+  论坛地址：https://nixware.cc/threads/12530/  
+  脚本状态：最后更新于2021.1.31，由民间大神修复，公开源码  
+  简要介绍：很不错的semirage helper，但是作者和AntiAim Script.lua作者是同一位，被ban了。只不过这次源码公开了，可以修复和增添功能（~也可以paste~），值得在semirage使用。
+
+* [Simple LowDelta.lua](https://github.com/EPCN-fla/Nixware-Instruction/blob/main/lua/rage/Simple%20LowDelta.lua)  
+  论坛地址：https://nixware.cc/threads/17562/  
+  脚本状态：最后更新于2021.7.18，公开源码  
+  简要介绍：很简单的AA辅助lua，适合与本体AA一同工作，只不过锁定了平时desync length为60不太合适，本仓库的Simple LowDelta.lua将允许用户自己设置desync length。
+
+* [aimbot.lua](https://github.com/EPCN-fla/Nixware-Instruction/blob/main/lua/rage/aimbot.lua)  
+  论坛地址：https://nixware.cc/threads/13767/  
+  脚本状态：最后更新于2021.2.18，非公开源码  
+  简要介绍：比较不错的helper，亮眼功能是跳狙功能，设置的选项更多，面对复杂的情况更能得心应手，~但是没公开源码不能paste了~。
+
+* [allweaponmindmg.lua](https://github.com/EPCN-fla/Nixware-Instruction/blob/main/lua/rage/allweaponmindmg.lua)  
+  论坛地址：https://nixware.cc/threads/16086/  
+  脚本状态：最后更新于2021.4.20，非公开源码  
+  简要介绍：所有种类的武器最低伤害修改lua，非常有用，**强烈推荐**。
+
+* [better_exploits.lua](https://github.com/EPCN-fla/Nixware-Instruction/blob/main/lua/rage/better_exploits.lua)  
+  论坛地址：https://nixware.cc/threads/15581/  
+  脚本状态：最后更新于2021.5.15，公开源码  
+  简要介绍：增强DT/HS功能的lua，分离了DT和HS的绑定按键，方便快速启用DT/HS模式，**强烈推荐**。
+
+* [knife_bot.lua](https://github.com/EPCN-fla/Nixware-Instruction/blob/main/lua/rage/knife_bot.lua)  
+  论坛地址：https://nixware.cc/threads/15707/post-106770  
+  脚本状态：最后更新于UNKONWN，公开源码  
+  简要介绍：简单的自动刀lua，朴实无华但好用。
+
+* [zero pitch onpeek.lua](https://github.com/EPCN-fla/Nixware-Instruction/blob/main/lua/rage/zero%20pitch%20onpeek.lua)
+  论坛地址：无  
+  脚本状态：最后更新于2021.7.31，公开源码  
+  简要介绍：自己闲着无聊写的，配合本体aa使用，和Antihit.lua一样将按键绑定成autopeek相同的按键，当peek时会直立身体，实现更快的开枪和防止peek时被击中背部。
+ 
+***
+
+<h3 id="2.2">lua for visuals</h3>
+
+***
+
+<h3 id="2.3">lua for misc</h3>
+
+***
+
+<h1 id="3">进阶用法</h1>
+
+请学习lua并访问[Nixware API](https://api.nixware.cc/)调用nixware的功能，相信以你的智慧一定可以写出你想要的高级scripts！
