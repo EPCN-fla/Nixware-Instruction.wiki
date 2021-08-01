@@ -20,6 +20,7 @@
 * [进阶用法](#3)
 
 <h1 id="1">本体使用</h1>
+
 官方功能介绍：https://nixware.cc/threads/6026/  
 基本知识：绑定键位右键可更改操作模式，有四种模式：**Always on（始终开启）**、**Hold（长按开启）**、**Toggle（切换开启）**、**Force disabled（始终关闭）**；滑条选项可以**按TAB键**输入数值
 
@@ -125,3 +126,141 @@
   Slowwalk speed：慢走速度，范围为 **0%~100%**，调节慢走时的速度  
   Leg movement：腿部动作，有两个选项：**Never Slide（从不滑步）**、**Always Slide（始终滑步）**。多配合static leg（固定腿）拓展使用，防止在peek时敌人先打脚  
 
+***
+
+<h3 id="1.4">visuals</h3>
+
+![visuals](https://github.com/EPCN-fla/Nixware-Instruction/blob/main/screenshots/visuals.png)
+* **ESP**
+
+  Enable：开启透视  
+  Box：显示框框  
+  Name：显示名字  
+  Weapon name：显示武器名字  
+  Weapon icon：显示武器图标  
+  Ammo：显示弹药  
+  Health：显示生命值  
+  Skeleton：显示骨骼  
+  Hit skeleton：显示击中骨骼  
+  History skeleton：显示回溯骨骼  
+  Multipoints：显示边缘  
+  Armor：显示护甲值  
+  Sound：显示声音  
+  Glow：模型发光  
+  Flags：敌人状态  
+  Arrows：显示箭头  
+  Size：显示大小  
+  Distance：显示距离  
+  Time in dormant：透视休眠时间  
+  Use server sounds：使用服务器声音  
+
+* **Colored models**
+
+  Enable：开启模型上色  
+  Behind wall：墙后模型颜色  
+  Material：上色类型  
+  Ragdoll chams：布偶上色，此处布偶是指布偶模型，与身体部位有关  
+  Disable model occlusion：关闭模型阻挡，开启后不显示墙体后的模型  
+
+* **Misc**
+
+  Watermark：开启水印  
+  OBS bypass：绕过OBS  
+  Spectators：开启观众  
+  Force crosshair：强制准星  
+  Draw aimbot FOV：绘制准星范围  
+  Penetration crosshair：穿墙准星  
+  Grenade prediction：手雷轨迹预测  
+  Thirdperson：第三人称视角  
+  Force thirdperson：强制第三人称视角  
+  Nightmode：夜晚视觉  
+  Hitmarker：击中标记  
+  Hit sound：击中音效  
+  Kill sound：击杀音效  
+  No scope：消除开镜黑边，有两个选项：**Stalic（静态）**、**Dynamic（动态）**  
+  Removals：屏蔽内容  
+
+***
+
+<h3 id="1.5">skins</h3>
+
+![skins](https://github.com/EPCN-fla/Nixware-Instruction/blob/main/screenshots/skins.png)
+* **Skinchanger**
+
+  Knife/Gloves/Weapons：刀/手套/武器皮肤修改  
+  Model：对应模型  
+  Wear：磨损，范围为 **0.001~1.000**  
+  Seed：模板，范围为 **0~1000**  
+  StatTrak：击杀计数器，范围为 **-1~999999**  
+  点击Apply应用
+
+* **Knife/Gloves/Weapons paintkit**
+
+  由于数目过大，皮肤中英文对应请自行百度，寻找想要的模板请善用搜索功能
+
+* **Extra**
+
+  Agent CT：警方干员模型  
+  Agent T：匪方干员模型  
+  Override view FOV：第一人称视野，范围为 **0.000~150.000**  
+  Aspect ratio：屏幕拉伸，范围为 **0.000~5.000**  
+  Viewmodel editor：手臂模型修改  
+  Viewmodel X：手臂X轴，范围为 **-20.000~20.000**  
+  Viewmodel Y：手臂Y轴，范围为 **-20.000~20.000**  
+  Viewmodel Z：手臂Z轴，范围为 **-20.000~20.000**  
+  Viewmodel roll：手臂旋转，范围为 **-180.000~180.000**  
+  Viewmodel FOV：手臂视野，范围为 **0.000~180.000**  
+
+***
+
+<h3 id="1.6">lua</h3>
+
+![lua](https://github.com/EPCN-fla/Nixware-Instruction/blob/main/screenshots/lua.png)
+
+* **Scripts/Scripts items**
+
+  详见[拓展（Lua）使用](#2)
+
+* **Action**
+
+  Load script：加载脚本  
+  Reload all：重新加载所有脚本  
+  Unload all：卸载所有脚本  
+  Refresh：刷新脚本列表  
+
+***
+
+<h3 id="1.7">misc</h3>
+
+![misc](https://github.com/EPCN-fla/Nixware-Instruction/blob/main/screenshots/misc.png)
+* **Movement**
+
+  Bunnyhop：自动连跳，俗称bhop  
+  Autostrafer：自动加速，开启后在空中自动加速  
+  Fast stop：快速急停  
+  Fast duck：快速下蹲，利用漏洞消除蹲伏耐力  
+  Jump bug：跳跃漏洞，可绑定键位，默认始终开启  
+  Edge jump：边缘跳跃，可绑定键位，默认始终开启  
+
+* **Miscellaneous**
+
+  Clantag：组名  
+  Unlock hidden convars：解锁隐藏convars  
+  Unlock hidden convars：解锁作弊convars  
+  Unlock inventory access：解锁库存切换  
+  Show MM ranks：显示官匹段位  
+  Show enemy money：显示敌人金钱  
+  Auto accept：自动接受比赛  
+  Overwatch revealer：监管显示双方信息  
+  Remove severside ads：移除服务器广告  
+  Antidll bypass：反DLL绕过VAC  
+  Ping spike：假延迟
+
+* **Settings**
+
+  Load/Save/Refresh：加载/保存/刷新cfg  
+  New config name：新cfg名称  
+  Create and save：创建并保存  
+  Unload cheat：卸载作弊
+
+<h1 id="1">拓展（Lua）使用</h1>
