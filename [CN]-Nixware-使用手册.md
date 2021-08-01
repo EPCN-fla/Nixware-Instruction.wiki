@@ -9,7 +9,7 @@
     * [visuals](#1.4)
     * [skins](#1.5)
     * [lua](#1.6)
-    * [legitbot](#1.7)
+    * [misc](#1.7)
 
 * [拓展（Lua）使用](#2)
 
@@ -263,4 +263,5 @@
   Create and save：创建并保存  
   Unload cheat：卸载作弊
 
-<h1 id="1">拓展（Lua）使用</h1>
+<h1 id="2">拓展（Lua）使用</h1>
+
