@@ -1,5 +1,5 @@
 # Welcome to the Nixware-Instruction wiki!
-### English Version
+### [English Version](https://github.com/EPCN-fla/Nixware-Instruction/wiki/%5BEN%5D-Nixware-Instruction)
 Please select the page beside according to your language.  
 Right now only support English & Simplified Chinese.  
 If you want to help translate the instruction in your language, please contact me through my email: ccharles_0713@yahoo.com
