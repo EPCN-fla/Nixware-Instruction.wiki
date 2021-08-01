@@ -1,1 +1,1 @@
-Reference: https://matt12945.gitbook.io/csgo-subreddit/
+Reference / 参考文档: https://matt12945.gitbook.io/csgo-subreddit/
