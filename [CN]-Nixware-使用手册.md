@@ -14,9 +14,10 @@
 
 * [拓展（Lua）使用](#2)
 
-    * [rage](#2.1)
-    * [visuals](#2.2)
-    * [misc](#2.3)
+    * [libs](#2.1)
+    * [rage](#2.2)
+    * [visuals](#2.3)
+    * [misc](#2.4)
 
 * [进阶用法](#3)
 
@@ -77,7 +78,7 @@
   Penetrate walls：穿墙，开启后会穿透墙体射击敌人，一般semirage关闭，hvh开启  
   Silent aim：静默瞄准，开启后射击时本地视角不会瞄准敌人，一般hvh开启  
   Desync correction：假身修正，也即俗称的解析器，会计算敌人的假身情况对真身进行射击。一般来说解析器是衡量一个cheat好坏的标准，**但是请记住IQ > ALL，解析器不能代表一个cheat的所有**  
-  FOV：视野角度，范围为 **0.000~180.000**，只有当处于所设定的范围内ragebot才会工作。一般semirage数值较低，hvh直接拉到最大
+  FOV：视野角度，范围为 **0.000~180.000**，只有当处于所设定的范围内ragebot才会工作。一般semirage数值较低，hvh直接拉到最大  
   Active exploit：开启漏洞，开启后会利用tickrate系统的bug来实现一些非常规操作。目前有且仅有两种模式：**Double tap（DT 双发）** 和 **Hide shots（HS 不抬头）**。当开启DT时，能够在1 tick时间内射出两发子弹，变相加快开枪速度。但是由于扩散的存在，会对准确率有一定的影响。对于单发武器如SSG 08和AWP，DT效果会变成射出一发子弹后teleport（闪现），因此配合autopeek功能可以快速击杀敌人，并有可能不掉血（取决于对手的开枪速度）。还有很重要的一点就是DT需要**recharge（充能）**，并且会**禁用fakelag**（使得fakelag在0 ~ 2范围内波动）。DT可以在官方服务器中使用，但是更多的是用于hvh服务器中。当开启HS时，能够取消on shot（抬头）状态，从而使得当你开枪时不会被敌人抓抬头，大大减少被爆头的几率，但是开启后开枪速度会稍稍减慢，并且同样的会**禁用fakelag**（使得fakelag在0 ~ 2范围内波动）。**DT和HS不能同时开启。**  
   Current config：当前武器配置，下拉可选择不同武器，独立配置每个武器的参数  
 
@@ -89,7 +90,7 @@
 
 * **Target**
 
-  Hitscan：射击部位，一共有六个选项：**Head（头部）**、**Pelvis（骨盆）**、**Stomach（腹部）**、**Chest（胸部）**、**Legs（腿部）**、**Foot（脚部）**，各个部位的伤害具体可见 **[csgo中的具体伤害计算](https://www.bilibili.com/read/cv3164601/)**
+  Hitscan：射击部位，一共有六个选项：**Head（头部）**、**Pelvis（骨盆）**、**Stomach（腹部）**、**Chest（胸部）**、**Legs（腿部）**、**Foot（脚部）**，各个部位的伤害具体可见 **[csgo中的具体伤害计算](https://www.bilibili.com/read/cv3164601/)**  
   Min damage：最低伤害，影响射击时造成的伤害和开枪速度  
   Safe points：安全部位，一共有三个选项：**Default（默认）**、**Prefer（偏向于）**、**Force（强制）**，优先级从小到大  
   Max misses：最大空枪数，影响开枪速度  
@@ -266,7 +267,50 @@
 
 <h1 id="2">拓展（Lua）使用</h1>
 
-<h3 id="2.1">lua for rage</h3>
+***
+
+## 依赖库
+
+**Libraries（依赖库）存放目录：~\Counter-Strike Global Offensive\lua**
+
+<h3 id="2.1">libs</h3>
+
+* [AdvancedAPI.lua](https://github.com/EPCN-fla/Nixware-Instruction/blob/main/lib/AdvancedAPI.lua)  
+  论坛地址：已下架  
+  简要说明：增强API lua，部分lua需搭配此lua使用。
+
+* [database.lua](https://github.com/EPCN-fla/Nixware-Instruction/blob/main/lib/database.lua)  
+  论坛地址：https://nixware.cc/threads/13964/  
+  简要说明：和json.lua一同工作，将两者放于~\Counter-Strike Global Offensive\lua文件夹下，并在C:\nixware\目录下新建database文件夹。
+
+* [ffi_helper.lua](https://github.com/EPCN-fla/Nixware-Instruction/blob/main/lib/ffi_helper.lua)  
+  论坛地址：https://nixware.cc/threads/11455/  
+  简要说明：很强大的helper lua，很多lua需要搭配此lua使用。
+
+* [json.lua](https://github.com/EPCN-fla/Nixware-Instruction/blob/main/lib/json.lua)  
+  论坛地址：https://nixware.cc/threads/13964/  
+  简要说明：和database.lua一同工作，将两者放于~\Counter-Strike Global Offensive\lua文件夹下，并在C:\nixware\目录下新建database文件夹。
+
+* [nixfications](https://github.com/EPCN-fla/Nixware-Instruction/blob/main/lib/nixfications.lua)  
+  论坛地址：https://nixware.cc/threads/15589/  
+  简要说明：advanced_logs.lua需搭配此lua使用。
+
+* [panorama.lua](https://github.com/EPCN-fla/Nixware-Instruction/blob/main/lib/panorama.lua)  
+  论坛地址：https://nixware.cc/threads/11456/  
+  简要说明：需要ffi_helper.lua，大部分界面修改lua需要搭配此lua使用。
+
+* [timers.lua](https://github.com/EPCN-fla/Nixware-Instruction/blob/main/lib/timers.lua)  
+  论坛地址：https://nixware.cc/threads/7591/  
+  简要说明：没太大用，少部分lua会搭配此lua使用。
+
+***
+
+## 脚本
+
+**Scripts（脚本）存放目录：~\Counter-Strike Global Offensive\nix\scripts**  
+**字体安装方法：右键选择 *为所有用户安装***
+
+<h3 id="2.2">lua for rage</h3>
 
 * [AA v1.2.lua](https://github.com/EPCN-fla/Nixware-Instruction/blob/main/lua/rage/AA%20v1.2.lua)  
   论坛地址：https://nixware.cc/threads/14517/  
@@ -343,18 +387,299 @@
   脚本状态：最后更新于UNKONWN，公开源码  
   简要介绍：简单的自动刀lua，朴实无华但好用。
 
-* [zero pitch onpeek.lua](https://github.com/EPCN-fla/Nixware-Instruction/blob/main/lua/rage/zero%20pitch%20onpeek.lua)
+* [silent_backtrack.lua](https://github.com/EPCN-fla/Nixware-Instruction/blob/main/lua/rage/silent_backtrack.lua)  
+  论坛地址：https://nixware.cc/threads/5901/  
+  脚本状态：最后更新于2020.6.5，公开源码  
+  简要介绍：简单的全省回溯上色（本体只有回溯骨骼上色），但是目前**失效**。
+
+* [zero pitch onpeek.lua](https://github.com/EPCN-fla/Nixware-Instruction/blob/main/lua/rage/zero%20pitch%20onpeek.lua)  
   论坛地址：无  
   脚本状态：最后更新于2021.7.31，公开源码  
   简要介绍：自己闲着无聊写的，配合本体aa使用，和Antihit.lua一样将按键绑定成autopeek相同的按键，当peek时会直立身体，实现更快的开枪和防止peek时被击中背部。
  
 ***
 
-<h3 id="2.2">lua for visuals</h3>
+<h3 id="2.3">lua for visuals</h3>
+
+* [Custom skybox.lua](https://github.com/EPCN-fla/Nixware-Instruction/blob/main/lua/visuals/Custom%20skybox.lua)  
+  论坛地址：https://nixware.cc/threads/14495/  
+  脚本状态：最后更新于2021.1.7，公开源码  
+  简要介绍：简单的自定义天空lua，辅助nighmode使用。
+
+* [Heartmarker.lua](https://github.com/EPCN-fla/Nixware-Instruction/blob/main/lua/visuals/Heartmarker.lua)  
+  论坛地址：https://nixware.cc/threads/13909/  
+  脚本状态：最后更新于2020.12.22，公开源码  
+  简要介绍：击中显示爱心伤害lua，可与其他hitmarker搭配。
+
+* [advanced_nightmode_alpha.lua](https://github.com/EPCN-fla/Nixware-Instruction/blob/main/lua/visuals/advanced_nightmode_alpha.lua)  
+  论坛地址：https://nixware.cc/threads/14790/  
+  脚本状态：最后更新于2021.1.22，公开源码  
+  简要介绍：增强夜晚视觉lua，能够调整多个亮度并配有fog（迷雾），**但目前fog功能失效，请等待修复。**
+
+* [asus_props.lua](https://github.com/EPCN-fla/Nixware-Instruction/blob/main/lua/visuals/asus_props.lua)  
+  论坛地址：https://nixware.cc/threads/14171/  
+  脚本状态：最后更新于2020.12.23，公开源码  
+  简要介绍：利用华硕驱动的漏洞显示透明墙体，目前貌似失效。
+
+* [disable_blur.lua](https://github.com/EPCN-fla/Nixware-Instruction/blob/main/lua/visuals/disable_blur.lua)  
+  论坛地址：无  
+  脚本状态：最后更新于UNKNOWN，公开源码  
+  简要介绍：非常简单的取消主界面模糊lua，开启后变成全透明。
+
+* [hitmarkers.lua](https://github.com/EPCN-fla/Nixware-Instruction/blob/main/lua/visuals/hitmarkers.lua)  
+  论坛地址：https://nixware.cc/threads/14225/  
+  脚本状态：最后更新于2020.12.25，公开源码  
+  简要介绍：功能比world_hitmarker.lua更全，基本使用此lua，**强烈推荐**。
+
+* [matrixshot.lua](https://github.com/EPCN-fla/Nixware-Instruction/blob/main/lua/visuals/matrixshot.lua)  
+  论坛地址：https://nixware.cc/threads/15998/  
+  脚本状态：最后更新于2021.4.14，公开源码  
+  简要介绍：击中保留敌人布偶模型lua，**强烈推荐**。
+
+* [weather.lua](https://github.com/EPCN-fla/Nixware-Instruction/blob/main/lua/visuals/weather.lua)  
+  论坛地址：https://nixware.cc/threads/14166/  
+  脚本状态：最后更新于2020.12.24，公开源码  
+  简要介绍：简单的天气lua，可以选择rain（下雨）或者snow（下雪），~适合高配电脑使用~。
+
+* [world_hitmarker.lua](https://github.com/EPCN-fla/Nixware-Instruction/blob/main/lua/visuals/world_hitmarker.lua)  
+  论坛地址：无  
+  脚本状态：最后更新于UNKNOWN，公开源码  
+  简要介绍：击中显示lua，很早的lua了，目前可被hitmarkers.lua完全替代。
 
 ***
 
-<h3 id="2.3">lua for misc</h3>
+<h3 id="2.4">lua for misc</h3>
+
+* [360knf2.lua](https://github.com/EPCN-fla/Nixware-Instruction/blob/main/lua/misc/360knf2.lua)  
+  论坛地址：https://nixware.cc/threads/17220/  
+  脚本状态：最后更新于2021.7.1，公开源码  
+  简要介绍：360度重刀（右键刀），可以在backwards（背身）时不抬头重刀敌人，比较有用。
+
+* [AA Indicator.lua](https://github.com/EPCN-fla/Nixware-Instruction/blob/main/lua/misc/AA%20Indicator.lua)  
+  论坛地址：https://nixware.cc/threads/17508/post-122427  
+  脚本状态：最后更新于2021.7.19，非公开源码  
+  简要介绍：能够显示fakelag（假卡）、height（身体高度）、velocity（速度）和keybinds（绑定键位）的lua，**强烈推荐**。  
+  **注意事项：需要安装字体[smallest_pixel-7.ttf](https://github.com/EPCN-fla/Nixware-Instruction/blob/main/font/smallest_pixel-7.ttf)**
+
+* [Anime ball.lua](https://github.com/EPCN-fla/Nixware-Instruction/blob/main/lua/misc/Anime%20ball.lua)  
+  论坛地址：https://nixware.cc/threads/15717/  
+  脚本状态：最后更新于2021.5.23，公开源码  
+  简要介绍：头像球lua，请自行修改第一行代码，将图片路径改为你本地的图片路径，如果不明白请联系我。本仓库此lua添加了内圈RGB和用户名获取，格式位置，RGB变换速度请自行修改。  
+  **注意事项：需要安装字体[Verdana.ttf](https://github.com/EPCN-fla/Nixware-Instruction/blob/main/font/Verdana.ttf)**  
+
+* [Blockbot.lua](https://github.com/EPCN-fla/Nixware-Instruction/blob/main/lua/misc/Blockbot.lua)  
+  论坛地址：https://nixware.cc/threads/11923/  
+  脚本状态：最后更新于2020.12.29，公开源码  
+  简要介绍：阻挡队友的恶搞lua，酌情使用。
+
+* [Bomb indicator.lua](https://github.com/EPCN-fla/Nixware-Instruction/blob/main/lua/misc/Bomb%20indicator.lua)  
+  论坛地址：https://nixware.cc/threads/16246/  
+  脚本状态：最后更新于2021.5.20，非公开源码  
+  简要介绍：炸弹指示器，**提供bomb esp，下包时间，爆炸时间，拆包时间**，综合性很强的lua，**强烈推荐**。  
+  **注意事项：需要安装字体[csgo_icons.ttf](https://github.com/EPCN-fla/Nixware-Instruction/blob/main/font/csgo_icons.ttf)，并且与Buylist.lua冲突，请自行判断优先级，先加载优先级高的lua**
+
+* [Buy List.lua](https://github.com/EPCN-fla/Nixware-Instruction/blob/main/lua/misc/Buy%20List.lua)  
+  论坛地址：https://nixware.cc/threads/16104/  
+  脚本状态：最后更新于2021.7.29，由民间大神修复，公开源码  
+  简要介绍：购买列表lua，有动画显示，**强烈推荐**。  
+  **注意事项：需要安装字体[csgo_icons.ttf](https://github.com/EPCN-fla/Nixware-Instruction/blob/main/font/csgo_icons.ttf)，并且与Bomb indicator.lua冲突，请自行判断优先级，先加载优先级高的lua**
+
+* [Damage indicators](https://github.com/EPCN-fla/Nixware-Instruction/blob/main/lua/misc/Damage%20indicators.lua)  
+  论坛地址：https://nixware.cc/threads/14230/  
+  脚本状态：最后更新于2021.2.27，非公开源码  
+  简要介绍：功能强大的指示器lua，涵盖**伤害列表，键位绑定，观察列表，水印**。但非常可惜**目前无法使用**，请等待修复。
+
+* [DesyncArrow.lua](https://github.com/EPCN-fla/Nixware-Instruction/blob/main/lua/misc/DesyncArrow.lua)  
+  论坛地址：https://nixware.cc/threads/977/  
+  脚本状态：最后更新于2021.1.7，公开源码  
+  简要介绍：简单的显示AA方法lua，推荐和本体使用。
+
+* [FPSBoost.lua](https://github.com/EPCN-fla/Nixware-Instruction/blob/main/lua/misc/FPSBoost.lua)  
+  论坛地址：https://nixware.cc/threads/4647/  
+  脚本状态：最后更新于2020.6.7，公开源码  
+  简要介绍：增强FPS的lua，开启后减少不必要画质，**强烈推荐**。 
+
+* [Fake Angle Indicator.lua](https://github.com/EPCN-fla/Nixware-Instruction/blob/main/lua/misc/Fake%20Angle%20Indicator.lua)  
+  论坛地址：https://nixware.cc/threads/17432/#post-121703  
+  脚本状态：最后更新于2021.7.13，公开源码  
+  简要介绍：显示当前假身角度的lua，本仓库此lua修改了显示位置，增加了显示边框，位置以及边框颜色请自行修改。
+
+* [Indicators.lua](https://github.com/EPCN-fla/Nixware-Instruction/blob/main/lua/misc/Indicators.lua)  
+  论坛地址：https://nixware.cc/threads/15552/  
+  脚本状态：最后更新于2021.5.18，非公开源码  
+  简要介绍：仿Neverlose指示器的lua，并含有**damage override（伤害覆盖）** 和 **Force Baim（只打身体）**功能，**强烈推荐**。  
+  **注意事项：需要安装字体[csgo_icons.ttf](https://github.com/EPCN-fla/Nixware-Instruction/blob/main/font/csgo_icons.ttf)、[font.ttf](https://github.com/EPCN-fla/Nixware-Instruction/blob/main/font/font.ttf)、[MuseoSansCyrl-900.ttf](https://github.com/EPCN-fla/Nixware-Instruction/blob/main/font/MuseoSansCyrl-900.ttf)**
+
+* [Line.lua](https://github.com/EPCN-fla/Nixware-Instruction/blob/main/lua/misc/Line.lua)  
+  论坛地址：无  
+  脚本状态：最后更新于UNKNOWN，公开源码  
+  简要介绍：仿otc v2的屏幕上方RGB线条lua。
+
+* [ModelChanger.lua](https://github.com/EPCN-fla/Nixware-Instruction/blob/main/lua/misc/ModelChanger.lua)  
+  论坛地址：https://nixware.cc/threads/14502/  
+  脚本状态：最后更新于2021.1.7，公开源码  
+  简要介绍：模型替换lua，可自定义模型名称和路径，**强烈推荐**。
+
+* [MolotovRadius.lua](https://github.com/EPCN-fla/Nixware-Instruction/blob/main/lua/misc/MolotovRadius.lua)  
+  论坛地址：https://nixware.cc/threads/15617/  
+  脚本状态：最后更新于2021.5.17，公开源码  
+  简要介绍：燃烧弹范围显示lua，简单好用，**强烈推荐**。
+
+* [Movement indicator.lua](https://github.com/EPCN-fla/Nixware-Instruction/blob/main/lua/misc/Movement%20indicator.lua)  
+  论坛地址：https://nixware.cc/threads/2326/  
+  脚本状态：最后更新于2020.7.26，公开源码  
+  简要介绍：速度波动图lua，~适合喜欢满屏幕全是指示器的玩家~。本仓库此lua修改了位置，请自行修改位置。
+
+* [Thirdperson.lua](https://github.com/EPCN-fla/Nixware-Instruction/blob/main/lua/misc/Thirdperson.lua)  
+  论坛地址：https://nixware.cc/threads/15966/  
+  脚本状态：最后更新于2021.4.12，公开源码  
+  简要介绍：顺滑第三人称lua，简单好用。
+
+* [Viewmodel_on_scope.lua](https://github.com/EPCN-fla/Nixware-Instruction/blob/main/lua/misc/Viewmodel_on_scope.lua)  
+  论坛地址：https://nixware.cc/threads/15479/  
+  脚本状态：最后更新于2021.5.21，公开源码  
+  简要介绍：仿SK的开镜lua，简单好用。
+
+* [advanced_logs.lua](https://nixware.cc/threads/15589/)  
+  论坛地址：https://nixware.cc/threads/15589/  
+  脚本状态：最后更新于2021.5.17，公开源码  
+  简要介绍：显示命中，受伤，购买信息，**强烈推荐**。  
+  **注意事项：需要安装字体[csgo_icons.ttf](https://github.com/EPCN-fla/Nixware-Instruction/blob/main/font/csgo_icons.ttf)**
+
+* [airstop.lua](https://github.com/EPCN-fla/Nixware-Instruction/blob/main/lua/misc/airstop.lua)  
+  论坛地址：无  
+  脚本状态：最后更新于UNKNOWN，公开源码  
+  简要介绍：空中急停lua，可绑定按键，可修改急停流畅度。
+
+* [anticrasher.lua](https://github.com/EPCN-fla/Nixware-Instruction/blob/main/lua/misc/anticrasher.lua)  
+  论坛地址：https://nixware.cc/threads/16685/  
+  脚本状态：最后更新于2021.5.31，公开源码  
+  简要介绍：防炸房lua，原理是修改自动disconnect的时间，从25s增加到60mins，比较好用但不实用。  
+  **注意事项：需要依赖库[ffi_helper.lua](https://github.com/EPCN-fla/Nixware-Instruction/blob/main/lib/ffi_helper.lua)**
+
+* [bomb_timer.lua](https://github.com/EPCN-fla/Nixware-Instruction/blob/main/lua/misc/bomb_timer.lua)  
+  论坛地址：无  
+  脚本状态：最后更新于UNKNOWN，非公开源码  
+  简要介绍：炸弹时间显示lua，在屏幕上方显示进度条，不与Buylist.lua冲突，**强烈推荐**。
+
+* [buybot.lua](https://github.com/EPCN-fla/Nixware-Instruction/blob/main/lua/misc/buybot.lua)  
+  论坛地址：https://nixware.cc/threads/14172/  
+  脚本状态：最后更新于2020.10.23，公开源码  
+  简要介绍：自动购买武器lua，简单好用，**强烈推荐**。
+
+* [chat_revealer.lua](https://github.com/EPCN-fla/Nixware-Instruction/blob/main/lua/misc/chat_revealer.lua)  
+  论坛地址：https://nixware.cc/threads/16210/  
+  脚本状态：最后更新于2021.4.30，公开源码  
+  简要介绍：显示聊天框具体信息，**强烈推荐**。
+
+* [clantag.lua](https://github.com/EPCN-fla/Nixware-Instruction/blob/main/lua/misc/clantag.lua)  
+  论坛地址：无  
+  脚本状态：最后更新于UNKNOWN，公开源码  
+  简要介绍：组名lua
+
+* [clantag_stealer.lua](https://github.com/EPCN-fla/Nixware-Instruction/blob/main/lua/misc/clantag_stealer.lua)  
+  论坛地址：https://nixware.cc/threads/15111/  
+  脚本状态：最后更新于2021.2.14，公开源码  
+  简要介绍：偷组名lua，**强烈推荐**。
+
+* [crosshair_gitler.lua](https://github.com/EPCN-fla/Nixware-Instruction/blob/main/lua/misc/crosshair_gitler.lua)  
+  论坛地址：无  
+  脚本状态：最后更新于UNKNOWN，非公开源码  
+  简要介绍：准星lua
+
+* [enemy ping notifier.lua](https://github.com/EPCN-fla/Nixware-Instruction/blob/main/lua/misc/enemy%20ping%20notifier.lua)  
+  论坛地址：https://nixware.cc/threads/15906/  
+  脚本状态：最后更新于2021.4.6，非公开源码  
+  简要介绍：显示敌人的ping值，**目前无法使用**，请等待修复。
+
+* [fast_flip.lua](https://github.com/EPCN-fla/Nixware-Instruction/blob/main/lua/misc/fast_flip.lua)  
+  论坛地址：无  
+  脚本状态：最后更新于UNKNOWN，公开源码  
+  简要介绍：快速假身方向切换，只适用于本体AA，**强烈推荐**。
+
+* [gprediction on click.lua](https://github.com/EPCN-fla/Nixware-Instruction/blob/main/lua/misc/gprediction%20on%20click.lua)  
+  论坛地址：https://nixware.cc/threads/15312/  
+  脚本状态：最后更新于2021.2.26，公开源码  
+  简要介绍：投掷手雷时显示手雷轨迹，简单好用，**强烈推荐**。
+
+* [grenade_esp.lua](https://github.com/EPCN-fla/Nixware-Instruction/blob/main/lua/misc/grenade_esp.lua)  
+  论坛地址：无  
+  脚本状态：最后更新于UNKNOWN，公开源码  
+  简要介绍：显示手雷ESP的lua，可被nade esp.lua和nadeproxwarn.lua完全替代。
+
+* [jumpscout.lua](https://github.com/EPCN-fla/Nixware-Instruction/blob/main/lua/misc/jumpscout.lua)  
+  论坛地址：无  
+  脚本状态：最后更新于UNKNOWN，公开源码  
+  简要介绍：跳跃鸟狙lua，**目前失效，请使用aimbot.lua**
+
+* [killsay_custom.lua](https://github.com/EPCN-fla/Nixware-Instruction/blob/main/lua/misc/killsay_custom.lua)  
+  论坛地址：https://nixware.cc/threads/14908/  
+  脚本状态：最后更新于2021.1.30，公开源码  
+  简要介绍：自定义击杀说话lua，可以嘲讽被击杀的敌人。
+
+* [landingPitch.lua](https://github.com/EPCN-fla/Nixware-Instruction/blob/main/lua/misc/landingPitch.lua)  
+  论坛地址：https://nixware.cc/threads/17519/  
+  脚本状态：最后更新于2021.7.14，公开源码  
+  简要介绍：落地改变假身pitch的lua，只适用于本体AA，用处不大。
+
+* [messages_recode.lua](https://github.com/EPCN-fla/Nixware-Instruction/blob/main/lua/misc/messages_recode.lua)  
+  论坛地址：https://nixware.cc/threads/14419/  
+  脚本状态：最后更新于2021.1.9，公开源码  
+  简要介绍：显示命中，受伤，购买信息，加载时会卡顿，不是最佳选择。
+
+* [nade esp.lua](https://github.com/EPCN-fla/Nixware-Instruction/blob/main/lua/misc/nade%20esp.lua)  
+  论坛地址：https://nixware.cc/threads/13771/  
+  脚本状态：最后更新于2020.12.23，非公开源码  
+  简要介绍：手雷ESP lua，和nadeproxwarn.lua搭配使用更佳，**强烈推荐**。  
+  **注意事项：需要安装字体[visitor.ttf](https://github.com/EPCN-fla/Nixware-Instruction/blob/main/font/visitor.ttf)**
+
+* [nade helper.lua](https://github.com/EPCN-fla/Nixware-Instruction/blob/main/lua/misc/nade%20helper.lua)  
+  论坛地址：https://nixware.cc/threads/15282/  
+  脚本状态：最后更新于2021.7.12，非公开源码  
+  简要介绍：**nixware唯一的公开手雷投掷助手，目前失效，请等待修复，强烈推荐**。  
+  **注意事项：需要安装字体[undefeated1.ttf](https://github.com/EPCN-fla/Nixware-Instruction/blob/main/font/undefeated1.ttf)和nades.dat文件，请自行去论坛原贴下载使用（别人录制的点位：https://nixware.cc/threads/15901/）**
+
+* [nadeproxwarn.lua](https://github.com/EPCN-fla/Nixware-Instruction/blob/main/lua/misc/nadeproxwarn.lua)  
+  论坛地址：https://nixware.cc/threads/17478/  
+  脚本状态：最后更新于2021.7.10，非公开源码  
+  简要介绍：手雷ESP以及**范围预测**，**强烈推荐**。  
+  **注意事项：需要安装字体[csgo_icons.ttf](https://github.com/EPCN-fla/Nixware-Instruction/blob/main/font/csgo_icons.ttf)**
+
+* [preserve killfeed.lua](https://github.com/EPCN-fla/Nixware-Instruction/blob/main/lua/misc/preserve%20killfeed.lua)  
+  论坛地址：https://nixware.cc/threads/15912/  
+  脚本状态：最后更新于2021.4.7，非公开源码  
+  简要介绍：~求求你们别再说nixware没有击杀保存了~，击杀保存lua，**强烈推荐**。  
+
+* [quick_plant.lua](https://github.com/EPCN-fla/Nixware-Instruction/blob/main/lua/misc/quick_plant.lua)  
+  论坛地址：https://nixware.cc/threads/2771/  
+  脚本状态：最后更新于2020.5.25，公开源码  
+  简要介绍：快速下包lua，原理是判断自身距离包点最近位置，到达该位置后自动下包，**HVH中强烈推荐**。
+
+* [radar.lua](https://github.com/EPCN-fla/Nixware-Instruction/blob/main/lua/misc/radar.lua)  
+  论坛地址：无  
+  脚本状态：最后更新于UNKNOWN，公开源码  
+  简要介绍：显示雷达ESP敌人，简单好用。
+
+* [simple_hitlist.lua](https://github.com/EPCN-fla/Nixware-Instruction/blob/main/lua/misc/simple_hitlist.lua)  
+  论坛地址：https://nixware.cc/threads/14831/  
+  脚本状态：最后更新于2021.1.28，公开源码  
+  简要介绍：击杀列表，包括玩家id，伤害，命中/未命中信息，在Damage indictor.lua修复前是唯一的公开hitlist，**强烈推荐**。
+
+* [static_legs.lua](https://github.com/EPCN-fla/Nixware-Instruction/blob/main/lua/misc/static_legs.lua)  
+  论坛地址：无  
+  脚本状态：最后更新于UNKNOWN，公开源码  
+  简要介绍：固定腿lua，**强烈推荐**。
+
+* [trails.lua](https://github.com/EPCN-fla/Nixware-Instruction/blob/main/lua/misc/trails.lua)  
+  论坛地址：https://nixware.cc/threads/15350/  
+  脚本状态：最后更新于2021.2.28，公开源码  
+  简要介绍：移动轨迹lua，**强烈推荐**。
+
+* [valorantKillAnnouncer.lua](https://github.com/EPCN-fla/Nixware-Instruction/blob/main/lua/misc/valorantKillAnnouncer.lua)  
+  论坛地址：https://nixware.cc/threads/17121/  
+  脚本状态：最后更新于2021.6.25，公开源码  
+  简要介绍：击杀显示动画，加载时会卡顿，只建议高配电脑使用。  
+  **注意事项：需要下载指定文件并解压到指定目录，详见论坛原贴。**
 
 ***
 
