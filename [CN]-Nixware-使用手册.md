@@ -35,7 +35,7 @@
 
   Enable：开启合法bot，一般绿演使用  
   Attack team：开启友伤，开启后当敌人和队友在同一枪线上时依旧开火  
-  Somke check：烟雾检查  
+  Smoke check：烟雾检查  
   Flash check：闪光检查  
   Scope check：开镜检查  
   Jump check：跳跃检查  
