@@ -24,7 +24,7 @@ Current applicable version：**v2021.8.1**
 <h1 id="1">Body usage</h1>
 
 Official introduction：https://nixware.cc/threads/6026/  
-Something you should know：You can right click the keybind options to change their mode. There are four modes now: **Always on**、**Hold**、**Toggle**、**Force disabled**. Slide options can be inserted specific value by pressing TAB.
+Something you should know：You can right click the keybind options to change their mode. There are four modes now: **Always on**、**Hold**、**Toggle**、**Force disabled**. Slide options can be inserted specific value by pressing **TAB**.
 
 ***
 
