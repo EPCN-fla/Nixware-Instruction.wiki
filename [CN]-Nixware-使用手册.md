@@ -358,7 +358,7 @@
   简要介绍：也是一个非常强大的helper，有望替代NFr.lua，目前缺少指示器以及NFr.lua的部分功能。对于这些功能本人已增加修改，详见Rage_helper.lua，**强烈推荐**。
 
 * [Rage_helper.lua](https://github.com/EPCN-fla/Nixware-Instruction/blob/main/lua/rage/Rage_helper.lua)  
-  论坛地址：https://nixware.cc/threads/16812/  
+  论坛地址：无  
   脚本状态：最后更新于2021.8.5，公开源码  
   简要介绍：RageEssentials.lua 的修改版本，含有各种功能及指示器，可替代NFr.lua。
 
