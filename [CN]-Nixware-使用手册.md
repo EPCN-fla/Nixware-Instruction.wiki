@@ -355,7 +355,12 @@
 * [RageEssentials.lua](https://github.com/EPCN-fla/Nixware-Instruction/blob/main/lua/rage/RageEssentials.lua)  
   论坛地址：https://nixware.cc/threads/16812/  
   脚本状态：最后更新于2021.7.19，公开源码  
-  简要介绍：也是一个非常强大的helper，有望替代NFr.lua，目前缺少指示器以及NFr.lua的部分功能，但是作者公开源码，自行加上不是什么难题，本人有空修改后会上传至本仓库，**强烈推荐**。
+  简要介绍：也是一个非常强大的helper，有望替代NFr.lua，目前缺少指示器以及NFr.lua的部分功能。对于这些功能本人已增加修改，详见Rage_helper.lua，**强烈推荐**。
+
+* [Rage_helper.lua](https://github.com/EPCN-fla/Nixware-Instruction/blob/main/lua/rage/Rage_helper.lua)  
+  论坛地址：https://nixware.cc/threads/16812/  
+  脚本状态：最后更新于2021.8.5，公开源码  
+  简要介绍：RageEssentials.lua 的修改版本，含有各种功能及指示器，可替代NFr.lua。
 
 * [Semi-Rage Helper.lua](https://github.com/EPCN-fla/Nixware-Instruction/blob/main/lua/rage/Semi-Rage%20Helper.lua)  
   论坛地址：https://nixware.cc/threads/12530/  
