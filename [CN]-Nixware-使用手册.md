@@ -353,7 +353,7 @@
   简要介绍：非常强大的helper，有多种功能和指示器，但是作者和AntiAim Script.lua作者是同一位，被ban了，源码也未公布，无法更新或者修改。截止手册更新日期还能够使用。
 
 * [RageEssentials.lua](https://github.com/EPCN-fla/Nixware-Instruction/blob/main/lua/rage/RageEssentials.lua)  
-  论坛地址：https://nixware.cc/threads/14487/  
+  论坛地址：https://nixware.cc/threads/16812/  
   脚本状态：最后更新于2021.7.19，公开源码  
   简要介绍：也是一个非常强大的helper，有望替代NFr.lua，目前缺少指示器以及NFr.lua的部分功能，但是作者公开源码，自行加上不是什么难题，本人有空修改后会上传至本仓库，**强烈推荐**。
 
