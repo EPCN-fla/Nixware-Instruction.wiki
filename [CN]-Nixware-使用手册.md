@@ -324,7 +324,7 @@
   
 * [Antihit.lua](https://github.com/EPCN-fla/Nixware-Instruction/blob/main/lua/rage/Antihit.lua)  
   论坛地址：https://nixware.cc/threads/16435/  
-  脚本状态：最后更新于2021.7.8，公开源码  
+  脚本状态：论坛版本最后更新于2021.7.8；仓库版本最后更新于2021.7.28，公开源码  
   简要介绍：另一个比较强大的AA lua，同样提供多种desync类型，以及假身指示器，并且更新快，公开源码方便修改或者增加功能。本仓库的Antihit.lua增加了Zero pitch onpeek功能，只要将按键绑定成autopeek相同的按键，当peek时会直立身体，实现更快的开枪和防止peek时被击中背部，**强烈推荐**。
 
 * [DT Helper.lua](https://github.com/EPCN-fla/Nixware-Instruction/blob/main/lua/rage/DT%20Helper.lua)  
@@ -370,7 +370,7 @@
 
 * [Simple LowDelta.lua](https://github.com/EPCN-fla/Nixware-Instruction/blob/main/lua/rage/Simple%20LowDelta.lua)  
   论坛地址：https://nixware.cc/threads/17562/  
-  脚本状态：最后更新于2021.7.18，公开源码  
+  脚本状态：论坛版本最后更新于2021.7.18；仓库版本最后更新于2021.8.2，公开源码  
   简要介绍：很简单的AA辅助lua，适合与本体AA一同工作，只不过锁定了平时desync length为60不太合适，本仓库的Simple LowDelta.lua将允许用户自己设置desync length。
 
 * [aimbot.lua](https://github.com/EPCN-fla/Nixware-Instruction/blob/main/lua/rage/aimbot.lua)  
@@ -474,7 +474,7 @@
 
 * [Anime ball.lua](https://github.com/EPCN-fla/Nixware-Instruction/blob/main/lua/misc/Anime%20ball.lua)  
   论坛地址：https://nixware.cc/threads/15717/  
-  脚本状态：最后更新于2021.5.23，公开源码  
+  脚本状态：论坛版本最后更新于2021.5.23，仓库版本最后更新于2021.7.30，公开源码  
   简要介绍：头像球lua，请自行修改第一行代码，将图片路径改为你本地的图片路径，如果不明白请联系我。本仓库此lua添加了内圈RGB和用户名获取，格式位置，RGB变换速度请自行修改。  
   **注意事项：需要安装字体[Verdana.ttf](https://github.com/EPCN-fla/Nixware-Instruction/blob/main/font/Verdana.ttf)**  
 
@@ -487,13 +487,13 @@
   论坛地址：https://nixware.cc/threads/16246/  
   脚本状态：最后更新于2021.5.20，非公开源码  
   简要介绍：炸弹指示器，**提供bomb esp，下包时间，爆炸时间，拆包时间**，综合性很强的lua，**强烈推荐**。  
-  **注意事项：需要安装字体[csgo_icons.ttf](https://github.com/EPCN-fla/Nixware-Instruction/blob/main/font/csgo_icons.ttf)，并且与Buylist.lua冲突，请自行判断优先级，先加载优先级高的lua**
+  **注意事项：需要安装字体[csgo_icons.ttf](https://github.com/EPCN-fla/Nixware-Instruction/blob/main/font/csgo_icons.ttf)**
 
 * [Buy List.lua](https://github.com/EPCN-fla/Nixware-Instruction/blob/main/lua/misc/Buy%20List.lua)  
   论坛地址：https://nixware.cc/threads/16104/  
-  脚本状态：最后更新于2021.7.29，由民间大神修复，公开源码  
-  简要介绍：购买列表lua，有动画显示，**强烈推荐**。  
-  **注意事项：需要安装字体[csgo_icons.ttf](https://github.com/EPCN-fla/Nixware-Instruction/blob/main/font/csgo_icons.ttf)，并且与Bomb indicator.lua冲突，请自行判断优先级，先加载优先级高的lua**
+  脚本状态：论坛版本最后更新于2021.7.29，由民间大神修复；仓库版本最后更新于2021.8.6，由Fla1337修复，公开源码  
+  简要介绍：购买列表lua，有动画显示。本仓库修复了与Bomb indicator.lua冲突的问题，**强烈推荐**。  
+  **注意事项：需要安装字体[csgo_icons.ttf](https://github.com/EPCN-fla/Nixware-Instruction/blob/main/font/csgo_icons.ttf)**
 
 * [Damage indicators](https://github.com/EPCN-fla/Nixware-Instruction/blob/main/lua/misc/Damage%20indicators.lua)  
   论坛地址：https://nixware.cc/threads/14230/  
