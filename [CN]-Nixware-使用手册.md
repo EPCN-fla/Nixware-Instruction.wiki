@@ -441,6 +441,11 @@
   脚本状态：最后更新于2021.4.14，公开源码  
   简要介绍：击中保留敌人布偶模型lua，**强烈推荐**。
 
+* [tesla.lua](https://github.com/EPCN-fla/Nixware-Instruction/blob/main/lua/visuals/tesla.lua)  
+  论坛地址：https://nixware.cc/threads/10601/  
+  脚本状态：最后更新于2021.5.12，由民间大神修复，公开源码  
+  简要介绍：击杀后闪电特效lua，辅助视觉调整。
+
 * [weather.lua](https://github.com/EPCN-fla/Nixware-Instruction/blob/main/lua/visuals/weather.lua)  
   论坛地址：https://nixware.cc/threads/14166/  
   脚本状态：最后更新于2020.12.24，公开源码  
