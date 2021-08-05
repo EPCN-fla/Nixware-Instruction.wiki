@@ -361,6 +361,7 @@
   论坛地址：无  
   脚本状态：最后更新于2021.8.5，公开源码  
   简要介绍：RageEssentials.lua 的修改版本，含有各种功能及指示器，可替代NFr.lua。当前功能：rage常用功能、DT/HS/FL/FD状态下武器参数独立设置、指示器和击中列表。
+  **注意事项：需搭配[AdvancedAPI.lua](https://github.com/EPCN-fla/Nixware-Instruction/blob/main/lib/AdvancedAPI.lua)使用！**
 
 * [Semi-Rage Helper.lua](https://github.com/EPCN-fla/Nixware-Instruction/blob/main/lua/rage/Semi-Rage%20Helper.lua)  
   论坛地址：https://nixware.cc/threads/12530/  
