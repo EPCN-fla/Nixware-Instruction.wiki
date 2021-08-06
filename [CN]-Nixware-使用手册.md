@@ -303,6 +303,15 @@
   论坛地址：https://nixware.cc/threads/7591/  
   简要说明：没太大用，少部分lua会搭配此lua使用。
 
+* [init.lua](https://github.com/EPCN-fla/Nixware-Instruction/blob/main/lib/http/init.lua)  
+  论坛地址：https://nixware.cc/threads/15334/  
+  简要说明：https依赖lua的一个，需搭配luajit-curl.lua一同使用，涉及到https的lua需要搭配这两个lua使用。
+
+* [luajit-curl.lua](https://github.com/EPCN-fla/Nixware-Instruction/blob/main/lib/http/luajit-curl.lua)  
+  论坛地址：https://nixware.cc/threads/15334/  
+  简要说明：https依赖lua的另一个，需搭配init.lua一同使用，涉及到https的lua需要搭配这两个lua使用。  
+  **安装方法：将init.lua和luajit-curl.lua放置于~\Counter-Strike Global Offensive\lua\http文件夹中，没有则新建一个。之后下载[Curl for windows](https://curl.se/windows/)的32位版本，解压后将bin文件夹下的libcurl.dll复制到C:\Windows\SysWOW64下，至此安装结束。**
+
 ***
 
 ## 脚本
@@ -592,6 +601,12 @@
   论坛地址：https://nixware.cc/threads/15111/  
   脚本状态：最后更新于2021.2.14，公开源码  
   简要介绍：偷组名lua，**强烈推荐**。
+
+* [cloud load config.lua](https://github.com/EPCN-fla/Nixware-Instruction/blob/main/lua/misc/cloud%20load%20config.lua)  
+  论坛地址：https://nixware.cc/threads/17744/  
+  脚本状态：最后更新于2021.8.5，非公开源码  
+  简要介绍：云载cfg的lua，非常牛，作者自己部署服务器用爱发电，可以便捷地分享参数和保存，**强烈推荐**。  
+  **注意事项：需安装[init.lua](https://github.com/EPCN-fla/Nixware-Instruction/blob/main/lib/http/init.lua)、[luajit-curl.lua](https://github.com/EPCN-fla/Nixware-Instruction/blob/main/lib/http/luajit-curl.lua)和[json.lua](https://github.com/EPCN-fla/Nixware-Instruction/blob/main/lib/json.lua)，安装方法见上文lib部分。**
 
 * [crosshair_gitler.lua](https://github.com/EPCN-fla/Nixware-Instruction/blob/main/lua/misc/crosshair_gitler.lua)  
   论坛地址：无  
