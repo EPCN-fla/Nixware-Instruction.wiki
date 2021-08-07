@@ -550,6 +550,12 @@
   脚本状态：最后更新于2020.7.26，公开源码  
   简要介绍：速度波动图lua，~适合喜欢满屏幕全是指示器的玩家~。本仓库此lua修改了位置，请自行修改位置。
 
+* [PanoramaModelChanger.lua](https://github.com/EPCN-fla/Nixware-Instruction/blob/main/lua/misc/PanoramaModelChanger.lua)  
+  论坛地址：https://nixware.cc/threads/14639/  
+  脚本状态：最后更新于2021.1.15，公开源码  
+  简要介绍：更改首页模型动作，恶搞lua，图一乐。  
+  **注意事项：需要依赖库[panorama.lua](https://github.com/EPCN-fla/Nixware-Instruction/blob/main/lib/panorama.lua)和其他文件，请去论坛下载**
+
 * [Thirdperson.lua](https://github.com/EPCN-fla/Nixware-Instruction/blob/main/lua/misc/Thirdperson.lua)  
   论坛地址：https://nixware.cc/threads/15966/  
   脚本状态：最后更新于2021.4.12，公开源码  
