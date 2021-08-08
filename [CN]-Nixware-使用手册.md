@@ -629,6 +629,12 @@
   脚本状态：最后更新于UNKNOWN，公开源码  
   简要介绍：快速假身方向切换，只适用于本体AA，**强烈推荐**。
 
+* [gif_loader.lua](https://github.com/EPCN-fla/Nixware-Instruction/blob/main/lua/misc/gif_loader.lua)  
+  论坛地址：无  
+  脚本状态：最后更新于2021.8.8，公开源码  
+  简要介绍：加载GIF动图的lua，可以通过修改源码新增自己想要的gif动图（需转化成png每帧图），二次元必备  
+  **注意事项：请自行研究如何添加或者联系我，png套图的位置在~\Counter-Strike Global Offensive\nix\images下，仓库images中有压缩包，解压文件夹到指定位置即可。举例：~\Counter-Strike Global Offensive\nix\images\paimon_gif**  
+
 * [gprediction on click.lua](https://github.com/EPCN-fla/Nixware-Instruction/blob/main/lua/misc/gprediction%20on%20click.lua)  
   论坛地址：https://nixware.cc/threads/15312/  
   脚本状态：最后更新于2021.2.26，公开源码  
