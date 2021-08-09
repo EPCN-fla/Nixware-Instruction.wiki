@@ -367,7 +367,7 @@
   简要介绍：也是一个非常强大的helper，有望替代NFr.lua，目前缺少指示器以及NFr.lua的部分功能。对于这些功能本人已增加修改，详见Rage_helper.lua，**强烈推荐**。
 
 * [Rage_helper.lua](https://github.com/EPCN-fla/Nixware-Instruction/blob/main/lua/rage/Rage_helper.lua)  
-  论坛地址：https://nixware.cc/threads/17768/  
+  论坛地址：自写  
   脚本状态：最后更新于2021.8.6，公开源码  
   简要介绍：RageEssentials.lua 的修改版本，含有各种功能及指示器，可替代NFr.lua。当前功能：rage常用功能、DT/HS/FL/FD状态下武器参数独立设置、指示器和击中列表。  
   **注意事项：需搭配[AdvancedAPI.lua](https://github.com/EPCN-fla/Nixware-Instruction/blob/main/lib/AdvancedAPI.lua)使用！**
@@ -582,6 +582,11 @@
   脚本状态：最后更新于2021.5.31，公开源码  
   简要介绍：防炸房lua，原理是修改自动disconnect的时间，从25s增加到60mins，比较好用但不实用。  
   **注意事项：需要依赖库[ffi_helper.lua](https://github.com/EPCN-fla/Nixware-Instruction/blob/main/lib/ffi_helper.lua)**
+
+* [bomb damage indicator.lua](https://github.com/EPCN-fla/Nixware-Instruction/blob/main/lua/misc/bomb%20damage%20indicator.lua)  
+  论坛地址：自写  
+  脚本状态：最后更新于2021.8.10，公开源码  
+  简要介绍：C4爆炸伤害显示lua，有效防止被C4炸死，**强烈推荐**。
 
 * [bomb_timer.lua](https://github.com/EPCN-fla/Nixware-Instruction/blob/main/lua/misc/bomb_timer.lua)  
   论坛地址：无  
