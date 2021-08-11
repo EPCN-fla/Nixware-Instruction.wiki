@@ -713,6 +713,11 @@
   脚本状态：最后更新于UNKNOWN，公开源码  
   简要介绍：固定腿lua，**强烈推荐**。
 
+* [static_legs_inair.lua](https://github.com/EPCN-fla/Nixware-Instruction/blob/main/lua/misc/static_legs_inair.lua)  
+  论坛地址：无  
+  脚本状态：最后更新于UNKNOWN，公开源码  
+  简要介绍：空中固定腿lua，**强烈推荐**。
+
 * [trails.lua](https://github.com/EPCN-fla/Nixware-Instruction/blob/main/lua/misc/trails.lua)  
   论坛地址：https://nixware.cc/threads/15350/  
   脚本状态：最后更新于2021.2.28，公开源码  
