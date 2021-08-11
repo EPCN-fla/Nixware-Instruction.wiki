@@ -351,9 +351,9 @@
   脚本状态：最后更新于2021.7.30，公开源码  
   简要介绍：自己无聊写的lua，从[Semi-Rage Helper.lua](https://github.com/EPCN-fla/Nixware-Instruction/blob/main/lua/rage/Semi-Rage%20Helper.lua)中复制的Baim代码进行修改，附带指示器，国内hvh干拉服洗脚专用。
 
-* [LegitAA V1.5.lua](https://github.com/EPCN-fla/Nixware-Instruction/blob/main/lua/rage/LegitAA%20V1.5.lua)  
+* [LegitAA 1.6.lua](https://github.com/EPCN-fla/Nixware-Instruction/blob/main/lua/rage/LegitAA%201.6.lua)  
   论坛地址：https://nixware.cc/threads/14866/  
-  脚本状态：最后更新于2021.7.11，非公开源码  
+  脚本状态：最后更新于2021.8.10，公开源码（在论坛上）  
   简要介绍：目前论坛上唯一还在更新的合法aa，更新勤快，功能较全，附带指示器，红演的不二之选，**强烈推荐**。
 
 * [NFr.lua](https://github.com/EPCN-fla/Nixware-Instruction/blob/main/lua/rage/NFr.lua)  
