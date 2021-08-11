@@ -487,6 +487,11 @@
   简要介绍：头像球lua，请自行修改第一行代码，将图片路径改为你本地的图片路径，如果不明白请联系我。本仓库此lua添加了内圈RGB和用户名获取，格式位置，RGB变换速度请自行修改。  
   **注意事项：需要安装字体[Verdana.ttf](https://github.com/EPCN-fla/Nixware-Instruction/blob/main/font/Verdana.ttf)**  
 
+* [BetterClantags_1.4.lua](https://github.com/EPCN-fla/Nixware-Instruction/blob/main/lua/misc/BetterClantags_1.4.lua)  
+  论坛地址：https://nixware.cc/threads/14410/  
+  脚本状态：论坛版本最后更新于2021.1.14，公开源码（在论坛上）  
+  简要介绍：第一次启动脚本后，会在C盘上创建一个BetterClantags文件夹。在该文件夹下创建你想要的组名并保存为txt文件，之后在脚本中启用即可。  
+
 * [Blockbot.lua](https://github.com/EPCN-fla/Nixware-Instruction/blob/main/lua/misc/Blockbot.lua)  
   论坛地址：https://nixware.cc/threads/11923/  
   脚本状态：最后更新于2020.12.29，公开源码  
