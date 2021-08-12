@@ -734,6 +734,11 @@
   简要介绍：击杀显示动画，加载时会卡顿，只建议高配电脑使用。  
   **注意事项：需要下载指定文件并解压到指定目录，详见论坛原贴。**
 
+* [watermark.lua](https://github.com/EPCN-fla/Nixware-Instruction/blob/main/lua/misc/watermark.lua)  
+  论坛地址：https://nixware.cc/threads/14858/  
+  脚本状态：最后更新于2021.8.9，公开源码  
+  简要介绍：很酷炫的水印lua，面板自定义较少，但是公开源码可以更好地修改。
+
 ***
 
 <h1 id="3">进阶用法</h1>
