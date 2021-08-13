@@ -561,6 +561,11 @@
   简要介绍：更改首页模型动作，恶搞lua，图一乐。  
   **注意事项：需要依赖库[panorama.lua](https://github.com/EPCN-fla/Nixware-Instruction/blob/main/lib/panorama.lua)和其他文件，请去论坛下载**
 
+* [Skeet Indicators.lua](https://github.com/EPCN-fla/Nixware-Instruction/blob/main/lua/misc/Skeet%20Indicators.lua)  
+  论坛地址：https://nixware.cc/threads/17596/  
+  脚本状态：最后更新于2021.7.21，公开源码  
+  简要介绍：非常好看的仿sk按键绑定和水印lua，带动画特效，**强烈推荐**。  
+
 * [Thirdperson.lua](https://github.com/EPCN-fla/Nixware-Instruction/blob/main/lua/misc/Thirdperson.lua)  
   论坛地址：https://nixware.cc/threads/15966/  
   脚本状态：最后更新于2021.4.12，公开源码  
