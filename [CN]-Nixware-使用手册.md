@@ -333,8 +333,8 @@
   
 * [Antihit.lua](https://github.com/EPCN-fla/Nixware-Instruction/blob/main/lua/rage/Antihit.lua)  
   论坛地址：https://nixware.cc/threads/16435/  
-  脚本状态：论坛版本最后更新于2021.7.8；仓库版本最后更新于2021.7.28，公开源码  
-  简要介绍：另一个比较强大的AA lua，同样提供多种desync类型，以及假身指示器，并且更新快，公开源码方便修改或者增加功能。本仓库的Antihit.lua增加了Zero pitch onpeek功能，只要将按键绑定成autopeek相同的按键，当peek时会直立身体，实现更快的开枪和防止peek时被击中背部，**强烈推荐**。
+  脚本状态：论坛版本最后更新于2021.8.24，公开源码  
+  简要介绍：另一个比较强大的AA lua，同样提供多种desync类型，以及假身指示器，并且更新快，公开源码方便修改或者增加功能，**强烈推荐**。
 
 * [DT Helper.lua](https://github.com/EPCN-fla/Nixware-Instruction/blob/main/lua/rage/DT%20Helper.lua)  
   论坛地址：https://nixware.cc/threads/15098/  
@@ -363,7 +363,7 @@
 
 * [RageEssentials.lua](https://github.com/EPCN-fla/Nixware-Instruction/blob/main/lua/rage/RageEssentials.lua)  
   论坛地址：https://nixware.cc/threads/16812/  
-  脚本状态：最后更新于2021.7.19，公开源码  
+  脚本状态：最后更新于2021.8.24，公开源码  
   简要介绍：也是一个非常强大的helper，有望替代NFr.lua，目前缺少指示器以及NFr.lua的部分功能。对于这些功能本人已增加修改，详见Rage_helper.lua，**强烈推荐**。
 
 * [Rage_helper.lua](https://github.com/EPCN-fla/Nixware-Instruction/blob/main/lua/rage/Rage_helper.lua)  
