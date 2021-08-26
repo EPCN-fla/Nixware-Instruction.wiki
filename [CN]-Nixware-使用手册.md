@@ -599,8 +599,8 @@
   简要介绍：炸弹时间显示lua，在屏幕上方显示进度条，不与Buylist.lua冲突，**强烈推荐**。
 
 * [buybot.lua](https://github.com/EPCN-fla/Nixware-Instruction/blob/main/lua/misc/buybot.lua)  
-  论坛地址：https://nixware.cc/threads/14172/  
-  脚本状态：最后更新于2020.10.23，公开源码  
+  论坛地址：https://nixware.cc/threads/18083/  
+  脚本状态：最后更新于2021.8.24，公开源码  
   简要介绍：自动购买武器lua，简单好用，**强烈推荐**。
 
 * [chat_revealer.lua](https://github.com/EPCN-fla/Nixware-Instruction/blob/main/lua/misc/chat_revealer.lua)  
