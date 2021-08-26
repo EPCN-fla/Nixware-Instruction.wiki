@@ -351,9 +351,9 @@
   脚本状态：最后更新于2021.7.30，公开源码  
   简要介绍：自己无聊写的lua，从[Semi-Rage Helper.lua](https://github.com/EPCN-fla/Nixware-Instruction/blob/main/lua/rage/Semi-Rage%20Helper.lua)中复制的Baim代码进行修改，附带指示器，国内hvh干拉服洗脚专用。
 
-* [LegitAA 1.6.lua](https://github.com/EPCN-fla/Nixware-Instruction/blob/main/lua/rage/LegitAA%201.6.lua)  
+* [LegitAA.lua](https://github.com/EPCN-fla/Nixware-Instruction/blob/main/lua/rage/LegitAA.lua)  
   论坛地址：https://nixware.cc/threads/14866/  
-  脚本状态：最后更新于2021.8.10，公开源码（在论坛上）  
+  脚本状态：最后更新于2021.8.14，公开源码（在论坛上）  
   简要介绍：目前论坛上唯一还在更新的合法aa，更新勤快，功能较全，附带指示器，红演的不二之选，**强烈推荐**。
 
 * [NFr.lua](https://github.com/EPCN-fla/Nixware-Instruction/blob/main/lua/rage/NFr.lua)  
@@ -407,11 +407,6 @@
   脚本状态：最后更新于2020.6.5，公开源码  
   简要介绍：简单的全省回溯上色（本体只有回溯骨骼上色），但是目前**失效**。
 
-* [zero pitch onpeek.lua](https://github.com/EPCN-fla/Nixware-Instruction/blob/main/lua/rage/zero%20pitch%20onpeek.lua)  
-  论坛地址：无  
-  脚本状态：最后更新于2021.7.31，公开源码  
-  简要介绍：自己闲着无聊写的，配合本体aa使用，和Antihit.lua一样将按键绑定成autopeek相同的按键，当peek时会直立身体，实现更快的开枪和防止peek时被击中背部。
- 
 ***
 
 <h3 id="2.3">lua for visuals</h3>
