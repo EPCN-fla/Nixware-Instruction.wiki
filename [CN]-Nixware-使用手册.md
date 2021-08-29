@@ -341,10 +341,10 @@
   脚本状态：最后更新于2021.2.21，公开源码  
   简要介绍：一个DT功能拓展的lua，能够修改在DT/HS/FD状态下枪械的命中率，命中部位，安全点，边缘数值，不错的拓展lua。
 
-* [DelCordPub3.0fix.lua](https://github.com/EPCN-fla/Nixware-Instruction/blob/main/lua/rage/DelCordPub3.0fix.lua)  
+* [DelCordPubFastFix.lua](https://github.com/EPCN-fla/Nixware-Instruction/blob/main/lua/rage/DelCordPubFastFix.lua)  
   论坛地址：https://nixware.cc/threads/13986/  
-  脚本状态：作者最近准备更新，日期未知，非公开源码  
-  简要介绍：基本上说得上是nixware[beta]功能最多的**免费lua**了。最大的缺点是加载时很慢，除此之外几乎无缺点，很多方面都有拓展，相当于几个lua整合在一起。当然主要的功能还是AA，但是很可惜这个lua的AA方面缺少一点功能，并且没有公开源码无法进行增加/修改，只能等待更新，不影响**强烈推荐**。
+  脚本状态：最后更新于2021.8.28，日期未知，非公开源码  
+  简要介绍：基本上说得上是nixware[beta]功能最多的**免费lua**了。最大的缺点是加载时很慢，除此之外几乎无缺点，很多方面都有拓展，相当于几个lua整合在一起。当然主要的功能还是AA，但是很可惜这个lua的AA方面缺少一点功能，并且没有公开源码无法进行增加/修改，只能等待更新，**强烈推荐**。
 
 * [Leg washer.lua](https://github.com/EPCN-fla/Nixware-Instruction/blob/main/lua/rage/Leg%20washer.lua)  
   论坛地址：无  
