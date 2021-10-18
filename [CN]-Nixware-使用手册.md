@@ -448,7 +448,7 @@
 
 * [tesla.lua](https://github.com/EPCN-fla/Nixware-Instruction/blob/main/lua/visuals/tesla.lua)  
   论坛地址：https://nixware.cc/threads/10601/  
-  脚本状态：最后更新于2021.5.12，由民间大神修复，公开源码  
+  脚本状态：最后更新于2021.10.15，公开源码  
   简要介绍：击杀后闪电特效lua，辅助视觉调整。
 
 * [weather.lua](https://github.com/EPCN-fla/Nixware-Instruction/blob/main/lua/visuals/weather.lua)  
@@ -693,9 +693,9 @@
   简要介绍：手雷ESP以及**范围预测**，**强烈推荐**。  
   **注意事项：需要安装字体[csgo_icons.ttf](https://github.com/EPCN-fla/Nixware-Instruction/blob/main/font/csgo_icons.ttf)**
 
-* [preserve killfeed.lua](https://github.com/EPCN-fla/Nixware-Instruction/blob/main/lua/misc/preserve%20killfeed.lua)  
+* [Preserve Killfeed.lua](https://github.com/EPCN-fla/Nixware-Instruction/blob/main/lua/misc/Preserve%20Killfeed.lua)  
   论坛地址：https://nixware.cc/threads/15912/  
-  脚本状态：最后更新于2021.4.7，非公开源码  
+  脚本状态：最后更新于2021.10.15，公开源码  
   简要介绍：~求求你们别再说nixware没有击杀保存了~，击杀保存lua，**强烈推荐**。  
 
 * [quick_plant.lua](https://github.com/EPCN-fla/Nixware-Instruction/blob/main/lua/misc/quick_plant.lua)  
@@ -715,12 +715,12 @@
 
 * [static_legs.lua](https://github.com/EPCN-fla/Nixware-Instruction/blob/main/lua/misc/static_legs.lua)  
   论坛地址：无  
-  脚本状态：最后更新于UNKNOWN，公开源码  
+  脚本状态：最后更新于2021.10.15，公开源码  
   简要介绍：固定腿lua，**强烈推荐**。
 
 * [static_legs_inair.lua](https://github.com/EPCN-fla/Nixware-Instruction/blob/main/lua/misc/static_legs_inair.lua)  
   论坛地址：无  
-  脚本状态：最后更新于UNKNOWN，公开源码  
+  脚本状态：最后更新于2021.10.15，公开源码  
   简要介绍：空中固定腿lua，**强烈推荐**。
 
 * [trails.lua](https://github.com/EPCN-fla/Nixware-Instruction/blob/main/lua/misc/trails.lua)  
